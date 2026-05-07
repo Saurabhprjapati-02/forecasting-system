@@ -1,0 +1,14 @@
+# Environments
+venv/
+__pycache__/
+*.pyc
+
+# Data files
+*.xlsx
+*.csv
+*.pdf
+*.zip
+
+# Trained models
+saved_models/
+*.pkl
